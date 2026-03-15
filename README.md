@@ -1,18 +1,3 @@
-# FoodHub - A Full-Stack Food Ordering System
-
-![Backend](https://img.shields.io/badge/Backend-PHP-blue.svg)
-![Mobile](https://img.shields.io/badge/Mobile-Java%20/%20Android-brightgreen.svg)
-![Database](https://img.shields.io/badge/Database-MySQL-orange.svg)
-![Frontend](https://img.shields.io/badge/Frontend-HTML%20/%20CSS%20/%20JS-yellow.svg)
-![Styling](https://img.shields.io/badge/Styling-Tailwind%20CSS-cyan.svg)
-![Architecture](<https://img.shields.io/badge/Architecture-MVVM%20(Android)-blueviolet.svg>)
-
-This repository contains the complete source code for **"Food Ordering System,"** a full-stack project developed for the partial fulfillment of the Bachelor of Computer Engineering degree at the National Academy of Science and Technology (NAST).
-
-The project's goal is to create a complete digital ecosystem that connects customers with local restaurants through a mobile app and a web-based admin panel. It digitizes the ordering process, reduces manual errors, and provides an efficient platform for both customers and restaurant owners.
-
----
-
 ## 🏛️ System Architecture
 
 The system is built on a classic 3-tier architecture, consisting of a client layer, a server/business logic layer, and a database layer.
@@ -118,17 +103,3 @@ Once the backend is live and you have its IP address or URL, you can configure t
 3.  **API URL:** Update the `BASE_URL` in the app's code (e.g., in `Constants.java`) to point to your live backend API.
 4.  **Run:** Build and run the app on an emulator or physical device.
 
----
-
-## 🎓 Project Details
-
-- **Institution:** National Academy of Science and Technology (NAST), Dhangadhi, Kailali
-- **Affiliation:** Pokhara University
-
-### 🧑‍💻 Authors
-
-- Hem Raj Joshi
-
-### Supervisor
-
-- Mr. Sunil Bahadur Bist (Lecturer, Department of Computer Engineering, NAST)
