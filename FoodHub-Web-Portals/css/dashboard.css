@@ -1,0 +1,215 @@
+/* Custom styles for Inter font and smoother transitions */
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f8f9fa;
+}
+
+.sidebar {
+    transition: transform 0.3s ease-in-out;
+}
+
+@media (min-width: 1024px) {
+
+    /* Equivalent to lg breakpoint */
+    .sidebar {
+        transform: translateX(0) !important;
+        /* Ensure sidebar is always visible on large screens */
+        height: 100vh;
+        /* Make sidebar always take full viewport height */
+    }
+}
+
+/* Style for the profile dropdown menu */
+.profile-dropdown {
+    top: calc(100% + 10px);
+    /* Position 10px below the header */
+    right: 0;
+    /* Align to the right of the parent */
+    min-width: 160px;
+    /* Minimum width for the dropdown */
+    z-index: 50;
+    /* Ensure it's above other content */
+}
+
+/* General transition for smooth appearance/disappearance of dropdown */
+.profile-dropdown-transition {
+    transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+    transform: translateY(-5px);
+    /* Start slightly above */
+}
+
+.profile-dropdown-transition.opacity-100 {
+    transform: translateY(0);
+    /* End at normal position */
+}
+
+/* Modal Styles */
+.modal-overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 99;
+}
+
+.modal-content {
+    z-index: 100;
+    transform: scale(0.95);
+    transition: transform 0.2s ease-out, opacity 0.2s ease-out;
+}
+
+.modal-content.scale-100 {
+    transform: scale(1);
+}
+
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* --- START: Custom Toast Notification Styles --- */
+#toast-container {
+    position: fixed;
+    top: 1.25rem;
+    /* 20px */
+    right: 1.25rem;
+    /* 20px */
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    /* 12px */
+}
+
+.toast {
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    /* 16px 24px */
+    border-radius: 0.5rem;
+    /* 8px */
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    color: white;
+    min-width: 300px;
+    opacity: 0;
+    transform: translateX(100%);
+    animation: slideIn 0.5s forwards, fadeOut 0.5s 4.5s forwards;
+}
+
+.toast-success {
+    background-color: #28a745;
+    /* A pleasant green */
+}
+
+.toast-error {
+    background-color: #dc3545;
+    /* A clear red */
+}
+
+.toast-info {
+    background-color: #17a2b8;
+    /* A nice blue/info color */
+}
+
+.toast-icon {
+    margin-right: 0.75rem;
+    /* 12px */
+}
+
+.toast-close {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.toast-close:hover {
+    opacity: 1;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+/* --- END: Custom Toast Notification Styles --- */
+
+/* New styles for menu/staff header */
+.section-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 640px) {
+    .section-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+.search-container {
+    position: relative;
+    width: 100%;
+}
+
+@media (min-width: 640px) {
+    .search-container {
+        width: auto;
+        max-width: 300px;
+    }
+}
+
+/* Enhanced styles for staff edit form modal */
+#edit-staff-form-container {
+    min-height: 600px;
+}
+
+#staff-modal-container {
+    max-height: 98vh !important;
+}
+
+/* Ensure proper scrolling for staff modal content */
+#staff-details-modal .overflow-y-auto {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e0 #f7fafc;
+}
+
+#staff-details-modal .overflow-y-auto::-webkit-scrollbar {
+    width: 6px;
+}
+
+#staff-details-modal .overflow-y-auto::-webkit-scrollbar-track {
+    background: #f7fafc;
+}
+
+#staff-details-modal .overflow-y-auto::-webkit-scrollbar-thumb {
+    background-color: #cbd5e0;
+    border-radius: 3px;
+}

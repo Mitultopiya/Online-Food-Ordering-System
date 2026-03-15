@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_white"
+    tools:context=".fragments.ProfileFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingVertical="16dp">
+
+        <!-- User Info Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#E0E0E0"
+            app:strokeWidth="1dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="20dp">
+
+                <ImageView
+                    android:id="@+id/profile_image"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:src="@drawable/ic_profile"
+                    app:tint="@color/brand_orange" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/user_full_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="User Name"
+                        android:textColor="@color/text_primary"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/user_email"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="user@example.com"
+                        android:textColor="@color/text_secondary" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Options Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginHorizontal="16dp"
+            android:background="@drawable/bg_rounded_section"
+            android:orientation="vertical">
+
+            <!-- Edit Profile -->
+            <RelativeLayout android:id="@+id/edit_profile_layout" style="@style/ProfileOptionLayout">
+                <ImageView android:id="@+id/edit_profile_icon" style="@style/ProfileOptionIcon" android:src="@drawable/ic_edit_profile" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/edit_profile_icon"
+                    android:text="Edit Profile"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+                <ImageView style="@style/ProfileOptionArrow" />
+            </RelativeLayout>
+
+            <View style="@style/ProfileOptionDivider" />
+
+            <!-- My Orders -->
+            <RelativeLayout android:id="@+id/my_orders_layout" style="@style/ProfileOptionLayout">
+                <ImageView android:id="@+id/my_orders_icon" style="@style/ProfileOptionIcon" android:src="@drawable/ic_orders" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/my_orders_icon"
+                    android:text="My Orders"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+                <ImageView style="@style/ProfileOptionArrow" />
+            </RelativeLayout>
+
+            <View style="@style/ProfileOptionDivider" />
+
+            <!-- Help & Support -->
+            <RelativeLayout android:id="@+id/help_layout" style="@style/ProfileOptionLayout">
+                <ImageView android:id="@+id/help_icon" style="@style/ProfileOptionIcon" android:src="@drawable/ic_help" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/help_icon"
+                    android:text="Help &amp; Support"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+                <ImageView style="@style/ProfileOptionArrow" />
+            </RelativeLayout>
+
+            <View style="@style/ProfileOptionDivider" />
+
+            <!-- About Us -->
+            <RelativeLayout android:id="@+id/about_layout" style="@style/ProfileOptionLayout">
+                <ImageView android:id="@+id/about_icon" style="@style/ProfileOptionIcon" android:src="@drawable/ic_about" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/about_icon"
+                    android:text="About Us"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+                <ImageView style="@style/ProfileOptionArrow" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <!-- Security Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginHorizontal="16dp"
+            android:background="@drawable/bg_rounded_section"
+            android:orientation="vertical">
+
+            <RelativeLayout android:id="@+id/change_password_layout" style="@style/ProfileOptionLayout">
+                <ImageView android:id="@+id/security_icon" style="@style/ProfileOptionIcon" android:src="@drawable/ic_security" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toEndOf="@id/security_icon"
+                    android:text="Change Password"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+                <ImageView style="@style/ProfileOptionArrow" />
+            </RelativeLayout>
+        </LinearLayout>
+
+        <!-- Logout Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/logout_button"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="32dp"
+            android:text="Logout"
+            android:textColor="#D32F2F"
+            app:icon="@drawable/ic_logout"
+            app:iconTint="#D32F2F" />
+
+    </LinearLayout>
+</ScrollView>

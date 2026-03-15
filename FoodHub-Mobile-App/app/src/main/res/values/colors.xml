@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="brand_primary">#FF5722</color>
+    <color name="brand_orange">#FF5722</color>
+
+
+    <color name="brand_primary_dark">#E64A19</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- UI Colors -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="navbar_background_off_white">#F7F7F7</color>
+    <color name="gray_light">#E0E0E0</color>
+    <color name="unread_notification_bg">#FFF3E0</color> <!-- A light orange -->
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+</resources>

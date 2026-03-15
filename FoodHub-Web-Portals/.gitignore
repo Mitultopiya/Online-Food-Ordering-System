@@ -1,0 +1,13 @@
+# Composer dependencies
+/vendor/
+
+# User-uploaded content
+/uploads/
+
+# Sensitive files with passwords
+/LOGIN DETAILS.txt
+/DB Connection/db_connect.php
+/config/firebase_credentials.json
+
+# Mac junk
+.DS_Store
